@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "391946304284",
+    "project_id": "my-ecommerce-app-lykalanugan",
+    "storage_bucket": "my-ecommerce-app-lykalanugan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:391946304284:android:0615c997e63b5ab42818d9",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNLKSeju-RJB-ALVZwtD_ZjPYbQdcNDFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
